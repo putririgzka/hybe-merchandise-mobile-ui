@@ -1,4 +1,4 @@
-# 🎵 HYBE Merchandise Mobile UI
+# 🎵 HYBE Merch UI
 
 A mobile e-commerce UI design created using Figma for purchasing official HYBE artist merchandise.
 
